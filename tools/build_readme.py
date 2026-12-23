@@ -30,9 +30,16 @@ islands = [("Design: open the ship's build log", SHIP), ("Tiji AI: open the live
            ("Entryloc: open the repository", ENTRY), ("The final act: still unexplored. See what I am working on", f"{ME}?tab=repositories")]
 chart = "".join(pic(f"voyage-{i}", a, 'width="20%"', u) for i, (a, u) in enumerate(islands, 1))
 
-md = f"""{pic("hero", "Pixel art: Harsh, seen from behind with thick wavy black hair and a purple hoodie, coding at a desk on a dock at dusk while a wooden ship waits offshore under a full moon. Text: Harsh, Software Engineer.", 'width="100%"', SHIP)}
+ALT = ("Line drawing of my ship, traced from its Blender model, with labels. Crow's nest: robotics and AI. Lanterns: Tiji AI. "
+       "Cabin: Entryloc. Lower deck: voice agent. Bow: the final act. Text: Harsh, Software Engineer.")
+STILL, DARK = "(prefers-reduced-motion: reduce)", "(prefers-color-scheme: dark)"
+hero = (f'<a href="{SHIP}"><picture><source media="{STILL} and {DARK}" srcset="assets/hero-dark.png">'
+        f'<source media="{STILL}" srcset="assets/hero-light.png"><source media="{DARK}" srcset="assets/live/hero-dark.png">'
+        f'<img src="assets/live/hero-light.png" width="100%" alt="{ALT}"></picture></a>')
 
-I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio. It's the one in the picture. Press it to read the build log.
+md = f"""{hero}
+
+I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio, with each part of it holding something I've made. This is its plan. Press it to read the build log.
 
 <br/>
 

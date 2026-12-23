@@ -97,7 +97,7 @@ def job(a):
 
 CHIPS = ("python typescript javascript sql pytorch scikit-learn ollama gemini react tailwind fastapi flask "
          "supabase postgresql redis celery docker playwright blender").split()
-JOBS = [("hero", 6, 34, 60, True), ("head-skills", 8, 12, 400, False)]
+JOBS = [("head-skills", 8, 12, 400, False)]
 JOBS += [(f"chips/{c}", 6, 11, 450 + 55 * i, False) for i, c in enumerate(CHIPS)]
 JOBS += [("head-projects", 8, 12, 80, False), ("project-entryloc", 4, 22, 150, True), ("project-tiji", 4, 22, 400, True),
          ("head-interests", 8, 12, 80, False), ("interest-robotics", 4, 22, 150, True), ("interest-ai", 4, 22, 400, True),
