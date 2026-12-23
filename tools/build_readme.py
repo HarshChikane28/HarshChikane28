@@ -30,16 +30,13 @@ islands = [("Design: open the ship's build log", SHIP), ("Tiji AI: open the live
            ("Entryloc: open the repository", ENTRY), ("The final act: still unexplored. See what I am working on", f"{ME}?tab=repositories")]
 chart = "".join(pic(f"voyage-{i}", a, 'width="20%"', u) for i, (a, u) in enumerate(islands, 1))
 
-ALT = ("Line drawing of my ship, traced from its Blender model, with labels. Crow's nest: robotics and AI. Lanterns: Tiji AI. "
-       "Cabin: Entryloc. Lower deck: voice agent. Bow: the final act. Text: Harsh, Software Engineer.")
-STILL, DARK = "(prefers-reduced-motion: reduce)", "(prefers-color-scheme: dark)"
-hero = (f'<a href="{SHIP}"><picture><source media="{STILL} and {DARK}" srcset="assets/hero-dark.png">'
-        f'<source media="{STILL}" srcset="assets/hero-light.png"><source media="{DARK}" srcset="assets/live/hero-dark.png">'
-        f'<img src="assets/live/hero-light.png" width="100%" alt="{ALT}"></picture></a>')
+ALT = "Harsh, Software Engineer. A figure in a pale tunic sits in tall grass with their back to us, looking out at a wide violet sky."
+hero = ('<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.webp">'
+        f'<img src="assets/live/hero.webp" width="100%" alt="{ALT}"></picture>')
 
 md = f"""{hero}
 
-I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio, with each part of it holding something I've made. This is its plan. Press it to read the build log.
+I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio. [Follow the build]({SHIP}).
 
 <br/>
 

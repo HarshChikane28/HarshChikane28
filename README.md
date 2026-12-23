@@ -1,6 +1,6 @@
-<a href="https://github.com/HarshChikane28/OnePiece_Portfolio"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/live/hero-dark.png"><img src="assets/live/hero-light.png" width="100%" alt="Line drawing of my ship, traced from its Blender model, with labels. Crow's nest: robotics and AI. Lanterns: Tiji AI. Cabin: Entryloc. Lower deck: voice agent. Bow: the final act. Text: Harsh, Software Engineer."></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.webp"><img src="assets/live/hero.webp" width="100%" alt="Harsh, Software Engineer. A figure in a pale tunic sits in tall grass with their back to us, looking out at a wide violet sky."></picture>
 
-I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio, with each part of it holding something I've made. This is its plan. Press it to read the build log.
+I'm an engineer with an artist's streak and a competitive one. I build AI products end to end, and I'm modelling a ship in Blender that will become my portfolio. [Follow the build](https://github.com/HarshChikane28/OnePiece_Portfolio).
 
 <br/>
 
